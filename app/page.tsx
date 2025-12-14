@@ -19,12 +19,18 @@ interface AnalysisResult {
   roadmap: string[];
   metadata: {
     stars: number;
-    deepInsights: {
-      codeQuality: "High" | "Medium" | "Low";
-      applicability: string;
-      maintainability: string;
-    };
-    stats: any; // Using any for simplicity or fully define it
+  };
+  deepInsights: {
+    codeQuality: "High" | "Medium" | "Low";
+    applicability: string;
+    maintainability: string;
+  };
+  stats: {
+    commits: number;
+    openPRs: number;
+    branches: number;
+    contributors: number;
+    lastCommitDate: string;
   };
 }
 
